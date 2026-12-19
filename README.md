@@ -1,4 +1,6 @@
 
+
+[![ExamSphere CI](https://github.com/shyandilyagorentla/adaptive-examination-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/shyandilyagorentla/adaptive-examination-platform/actions/workflows/ci.yml)
 # ExamSphere — Adaptive Examination Platform
 
 A full-stack examination and assessment platform built with
