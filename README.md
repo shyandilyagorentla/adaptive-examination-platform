@@ -1,9 +1,17 @@
-
-
-[![ExamSphere CI](https://github.com/shyandilyagorentla/adaptive-examination-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/shyandilyagorentla/adaptive-examination-platform/actions/workflows/ci.yml)
 # ExamSphere — Adaptive Examination Platform
 
 ![ExamSphere project cover](docs/branding/project-cover.svg)
+
+[![ExamSphere CI](https://github.com/shyandilyagorentla/adaptive-examination-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/shyandilyagorentla/adaptive-examination-platform/actions/workflows/ci.yml)
+
+![Java 21](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square)
+![WebSocket](https://img.shields.io/badge/WebSocket-555555?style=flat-square)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square)
 
 A full-stack examination and assessment platform built with
 Java 21, Spring Boot, React, TypeScript, and PostgreSQL.
